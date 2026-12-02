@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1796-second-largest-digit-in-a-string](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2264-largest-3-same-digit-number-in-string](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2264-largest-3-same-digit-number-in-string) |
+| [2299-strong-password-checker-ii](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2299-strong-password-checker-ii) |
 | [2409-count-days-spent-together](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
