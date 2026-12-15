@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0941-valid-mountain-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1254-number-of-closed-islands](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1254-number-of-closed-islands) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1324-print-words-vertically](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1324-print-words-vertically) |
 | [1333-filter-restaurants-by-vegan-friendly-price-and-distance](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1333-filter-restaurants-by-vegan-friendly-price-and-distance) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1352-product-of-the-last-k-numbers) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0498-diagonal-traverse](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0498-diagonal-traverse) |
 | [0695-max-area-of-island](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0695-max-area-of-island) |
 | [1254-number-of-closed-islands](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1254-number-of-closed-islands) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0498-diagonal-traverse](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0498-diagonal-traverse) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1324-print-words-vertically](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1324-print-words-vertically) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1441-build-an-array-with-stack-operations) |
 | [1701-average-waiting-time](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1701-average-waiting-time) |
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0594-longest-harmonious-subsequence](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0594-longest-harmonious-subsequence) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1357-apply-discount-every-n-orders](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2295-replace-elements-in-an-array) |
