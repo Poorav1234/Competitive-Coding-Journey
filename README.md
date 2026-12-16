@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0788-rotated-digits](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/0877-stone-game) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1352-product-of-the-last-k-numbers) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1863-sum-of-all-subset-xor-totals) |
