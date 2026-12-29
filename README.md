@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3843-first-element-with-unique-frequency](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3843-first-element-with-unique-frequency) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -349,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3843-first-element-with-unique-frequency](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3843-first-element-with-unique-frequency) |
 | [3934-smallest-unique-subarray](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1704-determine-if-string-halves-are-alike](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/1704-determine-if-string-halves-are-alike) |
 | [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2404-most-frequent-even-element](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/2404-most-frequent-even-element) |
+| [3843-first-element-with-unique-frequency](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3843-first-element-with-unique-frequency) |
 | [3978-unique-middle-element](https://github.com/Poorav1234/Competitive-Coding-Journey/tree/master/3978-unique-middle-element) |
 ## Binary Indexed Tree
 |  |
